@@ -1,0 +1,8 @@
+# --- runtime: the game itself needs NOTHING (stdlib only) ---
+# This file is intentionally dependency-free so the game runs offline
+# after a fresh checkout. `run.bat` / `run.ps1` still exercise the
+# install+update path (pip upgrade + `pip install -r requirements.txt`)
+# so "checks everything" is verifiable even with zero pins.
+#
+# To add a dependency later, pin it here, e.g.:
+# pillow==11.0.0
